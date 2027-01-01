@@ -74,7 +74,7 @@ AI 不是拿一张截图来“猜”你的设计。它通过 `designer` 工具�
 在终端（cmd / PowerShell）里执行这一条命令：
 
 ```
-pnpm add github:syskuku/syskuku-dsh-design
+pnpm add github:lain312ly/syskuku-dsh-design
 ```
 
 这条命令全平台通用（Windows / macOS / Linux）。

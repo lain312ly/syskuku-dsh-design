@@ -12,7 +12,7 @@ window.__ModuleLoader__.load({
       }
 
     const API = '/dsh-designer'
-    const INSTALL_COMMAND = 'pnpm add github:syskuku/syskuku-dsh-design'
+    const INSTALL_COMMAND = 'pnpm add github:lain312ly/syskuku-dsh-design'
     const MIN_ZOOM = 0.05
     const MAX_ZOOM = 8
     const PIXEL_GRID_ZOOM = 7
@@ -1493,7 +1493,7 @@ window.__ModuleLoader__.load({
 
     const DESIGN_FORMAT = 'dsh-design'
     const DESIGN_SCHEMA_VERSION = 4
-const DESIGN_APP_VERSION = '0.2.6'
+const DESIGN_APP_VERSION = '0.2.7'
     const DESIGN_MIN_READER_VERSION = '0.2.5'
 
     function compareDesignVersions(left, right) {
@@ -4257,7 +4257,7 @@ const DESIGN_APP_VERSION = '0.2.6'
           if (data.hasUpdate && data.latest && data.latest !== this.dismissedUpdate) {
             this.patch({ updateInfo: {
               ...data,
-              installCommand: data.installCommand || 'pnpm add github:syskuku/syskuku-dsh-design',
+              installCommand: data.installCommand || 'pnpm add github:lain312ly/syskuku-dsh-design',
             } })
           }
           return data
@@ -6891,8 +6891,8 @@ const DESIGN_APP_VERSION = '0.2.6'
     }
 
     const ABOUT_LINKS = [
-      { id: 'home', label: 'aboutHome', href: 'https://github.com/syskuku/syskuku-dsh-design', icon: 'frame' },
-      { id: 'repo', label: 'aboutRepo', href: 'https://github.com/syskuku/syskuku-dsh-design', icon: 'duplicate' },
+      { id: 'home', label: 'aboutHome', href: 'https://github.com/lain312ly/syskuku-dsh-design', icon: 'frame' },
+      { id: 'repo', label: 'aboutRepo', href: 'https://github.com/lain312ly/syskuku-dsh-design', icon: 'duplicate' },
       { id: 'site', label: 'aboutSite', href: 'https://www.imikufans.com', icon: 'image' },
       { id: 'bili', label: 'aboutBili', href: 'https://space.bilibili.com/473348127', icon: 'comment' },
     ]
@@ -6979,7 +6979,7 @@ const DESIGN_APP_VERSION = '0.2.6'
           ),
           h('div', { className: 'dsh-ds-modal-foot' },
             h('a', {
-              className: 'dsh-ds-btn primary', href: 'https://github.com/syskuku/syskuku-dsh-design',
+              className: 'dsh-ds-btn primary', href: 'https://github.com/lain312ly/syskuku-dsh-design',
               target: '_blank', rel: 'noreferrer noopener', style: { textDecoration: 'none' },
             }, '★ Star'),
             h('span', { className: 'dsh-ds-spacer' }),
@@ -6994,7 +6994,7 @@ const DESIGN_APP_VERSION = '0.2.6'
       const [copied, setCopied] = useState(false)
       if (!info) return null
       const close = () => store.dismissUpdate()
-      const command = info.installCommand || 'pnpm add github:syskuku/syskuku-dsh-design'
+      const command = info.installCommand || 'pnpm add github:lain312ly/syskuku-dsh-design'
       const copy = () => {
         const done = () => {
           setCopied(true)

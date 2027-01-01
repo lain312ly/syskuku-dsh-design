@@ -4,4 +4,4 @@
       config:
         dataDir: ''
         maxDocBytes: 16777216
-        repository: syskuku/syskuku-dsh-design
+        repository: lain312ly/syskuku-dsh-design

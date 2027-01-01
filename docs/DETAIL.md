@@ -3,7 +3,7 @@
 ## 安装
 
 ```
-pnpm add github:syskuku/syskuku-dsh-design
+pnpm add github:lain312ly/syskuku-dsh-design
 ```
 
 安装完成后请手动重启 DeepSeek Harness。若提示缺少 git：安装 Git（https://git-scm.com/downloads）；若提示缺少 pnpm：安装 Node.js 后执行 `npm install -g pnpm`。也可以直接把这条命令交给 DeepSeek Harness 安装。

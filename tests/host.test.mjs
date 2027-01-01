@@ -382,8 +382,8 @@ test('host surfaces update-required instead of wrapping a newer design as read-f
 })
 
 test('update metadata points at the renamed repository and one install command', async () => {
-  assert.equal(GITHUB_REPOSITORY, 'syskuku/syskuku-dsh-design')
-  assert.equal(INSTALL_COMMAND, 'pnpm add github:syskuku/syskuku-dsh-design')
+  assert.equal(GITHUB_REPOSITORY, 'lain312ly/syskuku-dsh-design')
+  assert.equal(INSTALL_COMMAND, 'pnpm add github:lain312ly/syskuku-dsh-design')
   const root = await mkdtemp(path.join(os.tmpdir(), 'dsh-design-host-'))
   const realFetch = globalThis.fetch
   const seen = []
@@ -399,10 +399,10 @@ test('update metadata points at the renamed repository and one install command',
     const { ctx, captured } = makeContext(cwd)
     apply(ctx, { dataDir: root })
     const state = await call(captured.routes[0], 'GET', '/dsh-designer/update')
-    assert.equal(seen[0], 'https://api.github.com/repos/syskuku/syskuku-dsh-design/releases/latest')
+    assert.equal(seen[0], 'https://api.github.com/repos/lain312ly/syskuku-dsh-design/releases/latest')
     assert.equal(state.body.ok, true)
     assert.equal(state.body.hasUpdate, true)
-    assert.equal(state.body.installCommand, 'pnpm add github:syskuku/syskuku-dsh-design')
+    assert.equal(state.body.installCommand, 'pnpm add github:lain312ly/syskuku-dsh-design')
     assert.equal(state.body.restartRequired, true)
   } finally {
     globalThis.fetch = realFetch

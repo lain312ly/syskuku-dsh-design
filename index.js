@@ -31,7 +31,7 @@ const ROUTE = '/dsh-designer'
 const PLUGIN_NAME = 'dsh-design-studio'
 const MAX_BODY_BYTES = 24 * 1024 * 1024
 /** Canonical GitHub repository and the one install command every update points at. */
-export const GITHUB_REPOSITORY = 'syskuku/syskuku-dsh-design'
+export const GITHUB_REPOSITORY = 'lain312ly/syskuku-dsh-design'
 export const INSTALL_COMMAND = `pnpm add github:${GITHUB_REPOSITORY}`
 const require = createRequire(import.meta.url)
 const PLUGIN_VERSION = require('./package.json').version
